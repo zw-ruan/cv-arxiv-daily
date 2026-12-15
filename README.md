@@ -3,7 +3,7 @@
 [![Stargazers][stars-shield]][stars-url]
 [![Issues][issues-shield]][issues-url]
 
-## Updated on 2026.12.13
+## Updated on 2026.12.15
 > Usage instructions: [here](./docs/README.md#usage)
 
 <details>
@@ -69,7 +69,7 @@
 |**2026-10-27**|**Learning Graph Beliefs for Active Radio Mapping With Decision-Certified Multi-Step Sensing**|Wangqian Chen et.al.|[2610.37717](http://arxiv.org/abs/2610.37717)|null|
 |**2026-10-27**|**Cartan-Ambrose-Hicks theorems and dual geodesic symmetries on statistical manifolds**|Naoto Satoh et.al.|[2610.36803](http://arxiv.org/abs/2610.36803)|null|
 |**2026-10-24**|**Road Infrastructure Perception for Autonomous Driving: Taxonomy, Representations, Tasks, and Challenges**|Guoyang Zhao et.al.|[2610.33758](http://arxiv.org/abs/2610.33758)|null|
-<p align=right>(<a href=#updated-on-20261213>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261215>back to top</a>)</p>
 
 ## Object Detection
 
@@ -125,7 +125,7 @@
 |**2026-12-03**|**Task-Oriented Variable-Rate DCVC-RT for Object Detection**|Dang Bui Dinh et.al.|[2612.04981](http://arxiv.org/abs/2612.04981)|null|
 |**2026-12-02**|**Variable-size Discovery and Representation of Atomic Propositions**|Francesco Ortame et.al.|[2612.04123](http://arxiv.org/abs/2612.04123)|null|
 |**2026-12-02**|**Efficient Multi-View 3D Perception by Dynamic Layer Selection (DLS3D)**|Danish Nazir et.al.|[2612.03469](http://arxiv.org/abs/2612.03469)|null|
-<p align=right>(<a href=#updated-on-20261213>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261215>back to top</a>)</p>
 
 ## SLAM/SFM
 
@@ -181,7 +181,7 @@
 |**2026-11-28**|**Double-Bounce Multi-Type Landmarks Batch Radio SLAM via MCMC and Graph-Based Optimization**|Zhibo Duan et.al.|[2611.38662](http://arxiv.org/abs/2611.38662)|null|
 |**2026-11-27**|**SDF-BA: Geometric Bundle Adjustment in Signed Distance Fields for LiDAR SLAM**|Yingyu Wang et.al.|[2611.38137](http://arxiv.org/abs/2611.38137)|null|
 |**2026-11-23**|**Depth Completion as In-Context Tabular Regression**|Chimata Anudeep et.al.|[2611.38013](http://arxiv.org/abs/2611.38013)|**[link](https://github.com/einnewfeyhaw/tabdepth)**|
-<p align=right>(<a href=#updated-on-20261213>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261215>back to top</a>)</p>
 
 [contributors-shield]: https://img.shields.io/github/contributors/Vincentqyw/cv-arxiv-daily.svg?style=for-the-badge
 [contributors-url]: https://github.com/Vincentqyw/cv-arxiv-daily/graphs/contributors
