@@ -7,13 +7,14 @@ layout: default
 [![Stargazers][stars-shield]][stars-url]
 [![Issues][issues-shield]][issues-url]
 
-## Updated on 2026.12.15
+## Updated on 2026.12.17
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## HD Map Construction
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-15**|**LOGIC+: LiDAR-Only Geometric-Intensity Confidence Grids for Drivable Area Estimation**|Juan Luis Hortelano et.al.|[2612.24727](http://arxiv.org/abs/2612.24727)|null|
 |**2026-12-14**|**UniRM: A Universal Large Model for Multiband 3D Radio Map Construction**|Xinyue Jiang et.al.|[2612.21531](http://arxiv.org/abs/2612.21531)|null|
 |**2026-12-12**|**Virtual Scatterer Modeling for Double-Directional Angular Channel Knowledge Map Construction**|Zixiang Ren et.al.|[2612.19699](http://arxiv.org/abs/2612.19699)|null|
 |**2026-12-12**|**Image-Source-Based Virtual Scatterer Modeling for Angular Channel Knowledge Map Construction**|Zixiang Ren et.al.|[2612.19697](http://arxiv.org/abs/2612.19697)|null|
@@ -319,6 +320,17 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-16**|**PGFDet: Native Polar-Domain Geometric Fusion for Underwater RGB-Sonar Object Detection**|Yi Xu et.al.|[2612.26023](http://arxiv.org/abs/2612.26023)|null|
+|**2026-12-16**|**Multi-Expert Anatomy-Guided Negotiation (MEAG) for Object Detection in Fetal Echocardiography**|Yuyuan Bao et.al.|[2612.25942](http://arxiv.org/abs/2612.25942)|null|
+|**2026-12-16**|**Difference-Guided Gating Method for High-Fidelity Fetal Heart Ultrasound Object Detection**|Wenda Qi et.al.|[2612.25908](http://arxiv.org/abs/2612.25908)|null|
+|**2026-12-15**|**Stronger Together, Robust Apart? Rethinking Modality Robustness in Multimodal Object Detection**|Maoxun Yuan et.al.|[2612.24651](http://arxiv.org/abs/2612.24651)|null|
+|**2026-12-15**|**A Multi-Node Performance Evaluation of Shared Edge AI Inference**|Raphael Walcher et.al.|[2612.24451](http://arxiv.org/abs/2612.24451)|null|
+|**2026-12-15**|**From State Frames to Event Intervals: Anchor-Free 1D and 2D Heart Sound Localization with Partial-Span Auditing, Edge Trade-Offs, and Exploratory Systolic Murmur Probing**|Aolin Zhou et.al.|[2612.24056](http://arxiv.org/abs/2612.24056)|null|
+|**2026-12-15**|**Frequency-Aware Spatial Alignment for Oriented Object Detection in Remote Sensing Images**|Changyu Gu et.al.|[2612.24041](http://arxiv.org/abs/2612.24041)|null|
+|**2026-12-15**|**Enhancing Trust in Automated Banking: An Explainable Deep Learning Approach to Forged Cheque Signature Verification**|Gopinath Behera et.al.|[2612.23970](http://arxiv.org/abs/2612.23970)|null|
+|**2026-12-15**|**Hierarchy-Guided Query Learning with Localization-Aware Selection for Open-Vocabulary Object Detection**|Jingzhou Chen et.al.|[2612.23887](http://arxiv.org/abs/2612.23887)|null|
+|**2026-12-15**|**Multi-Source Adaptive Fusion for Improving the Explainability of Object Detection Models: A Multi-Criteria Framework for YOLOv8**|FatemehSadat Seyedmomeni et.al.|[2612.23862](http://arxiv.org/abs/2612.23862)|null|
+|**2026-12-15**|**Open Perception Error Models for Connected and Autonomous Driving**|Luca Lusvarghi et.al.|[2612.23484](http://arxiv.org/abs/2612.23484)|null|
 |**2026-12-14**|**YOLOEZ: A Graphical Interface for Data Labeling, Training, and Inference with YOLO**|Michael Holm et.al.|[2612.22727](http://arxiv.org/abs/2612.22727)|null|
 |**2026-12-14**|**Robustness and Out-of-Distribution Generalization in Object Detection and Instance Segmentation Models**|Johannes Theodoridis et.al.|[2612.22626](http://arxiv.org/abs/2612.22626)|null|
 |**2026-12-14**|**Development of a Low-Cost 3D-Printed Four-Degree-of-Freedom Delta Robot as a Multidisciplinary Engineering Education Platform**|Zhen Gao et.al.|[2612.22352](http://arxiv.org/abs/2612.22352)|null|
@@ -1737,6 +1749,15 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-16**|**ScaleUWB: Ultra-Wideband Localization via Incremental Anchor Self-Calibration**|Zuoya Liu et.al.|[2612.26277](http://arxiv.org/abs/2612.26277)|null|
+|**2026-12-16**|**Coop3rSLAM: Infrastructure-less Cooperative SLAM with Feed-forward 3D Reconstruction Priors**|Justin Yue et.al.|[2612.25705](http://arxiv.org/abs/2612.25705)|null|
+|**2026-12-16**|**MITE: Mutual Information Tracking with Event Cameras**|David Dirnfeld et.al.|[2612.25667](http://arxiv.org/abs/2612.25667)|null|
+|**2026-12-15**|**AutoCOLMAP: An Agentic Harness for Tuning SfM in 3D Gaussian Splatting**|Hairong Yin et.al.|[2612.25372](http://arxiv.org/abs/2612.25372)|null|
+|**2026-12-15**|**Anneal: Hand Pose, Camera Trajectory, and Action Language from a Single World Model for Egocentric Video**|Pingxin Ku et.al.|[2612.24835](http://arxiv.org/abs/2612.24835)|null|
+|**2026-12-15**|**On-the-Fly S3D: Online Open-Vocabulary Semantic 3D Reconstruction from UAV Imagery**|Chunyu Dou et.al.|[2612.24560](http://arxiv.org/abs/2612.24560)|null|
+|**2026-12-15**|**DeCo: Training-Free Basis Maps for Depth Correction**|Ludvig Dillén et.al.|[2612.24222](http://arxiv.org/abs/2612.24222)|null|
+|**2026-12-15**|**CROSS 2: Multi-Session Mapping with Change-Robust Relocalization**|Jiaming Wang et.al.|[2612.23926](http://arxiv.org/abs/2612.23926)|null|
+|**2026-12-14**|**JADES: Influence of Environmental Overdensity on Variations from the Star-Forming Main-Sequence between 1<z<8**|Petra Mengistu et.al.|[2612.23236](http://arxiv.org/abs/2612.23236)|null|
 |**2026-12-14**|**TTRG-Planner: A Robust Multi-Story Global Path Planner**|Liam Boyle et.al.|[2612.22667](http://arxiv.org/abs/2612.22667)|null|
 |**2026-12-14**|**SemBridge: Shared Semantic Mapping for Navigation across Heterogeneous Robots**|Yaxuan Wang et.al.|[2612.22314](http://arxiv.org/abs/2612.22314)|null|
 |**2026-12-14**|**PoseSpecGS: Pose-Aligned Multimodal Gaussian Splatting with Spectrum-Response Rendering**|Tao Cheng et.al.|[2612.22300](http://arxiv.org/abs/2612.22300)|null|
