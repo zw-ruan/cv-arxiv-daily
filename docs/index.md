@@ -7,7 +7,7 @@ layout: default
 [![Stargazers][stars-shield]][stars-url]
 [![Issues][issues-shield]][issues-url]
 
-## Updated on 2026.12.17
+## Updated on 2026.12.19
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## HD Map Construction
@@ -320,6 +320,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-17**|**SGNet: A Scan-then-Gaze Network for Efficient Moving Object Detection in Satellite Videos**|Hongge Li et.al.|[2612.28988](http://arxiv.org/abs/2612.28988)|null|
+|**2026-12-17**|**Region-of-Interest Warping for Efficient Semantic Segmentation of Driving Scenes**|Timo Bartels et.al.|[2612.28637](http://arxiv.org/abs/2612.28637)|null|
+|**2026-12-17**|**Objectness-Guided Adaptive Patch Tokenization for Efficient 3D Object Detection and Tracking**|Theo Zimmermann et.al.|[2612.28607](http://arxiv.org/abs/2612.28607)|null|
+|**2026-12-17**|**Point Taken, Nuclei Missed: Evaluating Vision-Language Models for Ki67-Stained Nucleus Detection**|Ana Beatriz Vieira et.al.|[2612.28369](http://arxiv.org/abs/2612.28369)|null|
+|**2026-12-17**|**Trail Detection in night sky images on HPC**|Olivier Parisot et.al.|[2612.28171](http://arxiv.org/abs/2612.28171)|null|
+|**2026-12-17**|**Seek Before Fusion: Adaptive Thermal Retrieval for Unaligned RGB-T Salient Object Detection**|Kunpeng Wang et.al.|[2612.28143](http://arxiv.org/abs/2612.28143)|null|
+|**2026-12-17**|**SeaRaV: A Maritime Radar-Vision Benchmark and a Radar-Centric Fusion Framework for Vessel Detection**|Kun Zuo et.al.|[2612.28132](http://arxiv.org/abs/2612.28132)|null|
+|**2026-12-17**|**Not All Features Need Fusion: Rethinking Physical Complementarity in RGB-T Object Detection**|Duanni Meng et.al.|[2612.28114](http://arxiv.org/abs/2612.28114)|null|
+|**2026-12-17**|**Connecting the Points: Trajectory-Constrained Inference for Event-Based Tiny Object Detection**|Wuzhou Quan et.al.|[2612.28083](http://arxiv.org/abs/2612.28083)|null|
+|**2026-12-17**|**Advantage-Guided Query Policy Optimization for Incremental Vision-Language Object Detection**|Huaijie Wang et.al.|[2612.27992](http://arxiv.org/abs/2612.27992)|null|
 |**2026-12-16**|**PGFDet: Native Polar-Domain Geometric Fusion for Underwater RGB-Sonar Object Detection**|Yi Xu et.al.|[2612.26023](http://arxiv.org/abs/2612.26023)|null|
 |**2026-12-16**|**Multi-Expert Anatomy-Guided Negotiation (MEAG) for Object Detection in Fetal Echocardiography**|Yuyuan Bao et.al.|[2612.25942](http://arxiv.org/abs/2612.25942)|null|
 |**2026-12-16**|**Difference-Guided Gating Method for High-Fidelity Fetal Heart Ultrasound Object Detection**|Wenda Qi et.al.|[2612.25908](http://arxiv.org/abs/2612.25908)|null|
@@ -359,7 +369,7 @@ layout: default
 |**2026-12-09**|**H2-DETR: Hierarchical Hybrid Vision Transformer for Real-Time Object Detection**|Longfei Liu et.al.|[2612.14489](http://arxiv.org/abs/2612.14489)|null|
 |**2026-12-09**|**Parameter Efficient Domain Adaptive Object Detection via Noise-Guided Layer Selection**|Tzuhsuan Huang et.al.|[2612.14474](http://arxiv.org/abs/2612.14474)|null|
 |**2026-12-09**|**UniTabBank: A Large Scale Multi-Lingual, Multi-Layout, Multi-Type, Multi-Format Dataset for Table Detection**|Ajoy Mondal et.al.|[2612.14386](http://arxiv.org/abs/2612.14386)|null|
-|**2026-12-08**|**Ultralytics Tracker: Online Multi-Object Tracking with Detector-Native Appearance and Motion Uncertainty**|Glenn Jocher et.al.|[2612.14102](http://arxiv.org/abs/2612.14102)|null|
+|**2026-12-17**|**Ultralytics Tracker: Online Multi-Object Tracking with Detector-Native Appearance and Motion Uncertainty**|Glenn Jocher et.al.|[2612.14102](http://arxiv.org/abs/2612.14102)|null|
 |**2026-12-08**|**Exposure-Conditioned Depth-Free Space-Variant Defocus Augmentation for Single Domain-Generalized Detection**|Linh Trinh et.al.|[2612.13333](http://arxiv.org/abs/2612.13333)|null|
 |**2026-12-08**|**A robust and efficient vehicle velocity estimation pipeline based on short-term memory with object simplification**|Jiuxuan Tang et.al.|[2612.13143](http://arxiv.org/abs/2612.13143)|null|
 |**2026-12-08**|**Detection of Moving Objects via an Event-based Camera and a Fast Steering Mirror**|Chathushka Ranasinghe et.al.|[2612.13074](http://arxiv.org/abs/2612.13074)|null|
@@ -1749,6 +1759,11 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-17**|**Training Thermodynamic Language Models for Code by Semantic Mutational Learning**|Sai T. Reddy et.al.|[2612.29391](http://arxiv.org/abs/2612.29391)|null|
+|**2026-12-17**|**MoM: Metric World Mapping on Maps**|Hengyi Wang et.al.|[2612.28885](http://arxiv.org/abs/2612.28885)|null|
+|**2026-12-17**|**IMA-XR: A Modular Architecture for Lifelong-Learning Motion Agents in XR**|Bertram Taetz et.al.|[2612.28180](http://arxiv.org/abs/2612.28180)|null|
+|**2026-12-17**|**RigiTree: Pose-Free 4D Reconstruction of Dynamic Urban Scenes from a Moving Camera Rig**|Vladislav Lomtev et.al.|[2612.27727](http://arxiv.org/abs/2612.27727)|null|
+|**2026-12-16**|**SpokeSLAM: GNSS-Denied SLAM using the Raw Polar Spokes of a Marine X-Band Radar**|Jan Steckel et.al.|[2612.26667](http://arxiv.org/abs/2612.26667)|null|
 |**2026-12-16**|**ScaleUWB: Ultra-Wideband Localization via Incremental Anchor Self-Calibration**|Zuoya Liu et.al.|[2612.26277](http://arxiv.org/abs/2612.26277)|null|
 |**2026-12-16**|**Coop3rSLAM: Infrastructure-less Cooperative SLAM with Feed-forward 3D Reconstruction Priors**|Justin Yue et.al.|[2612.25705](http://arxiv.org/abs/2612.25705)|null|
 |**2026-12-16**|**MITE: Mutual Information Tracking with Event Cameras**|David Dirnfeld et.al.|[2612.25667](http://arxiv.org/abs/2612.25667)|null|
@@ -1766,7 +1781,7 @@ layout: default
 |**2026-12-12**|**MonoS6VO: Efficient Mamba-Based Monocular Visual Odometry for Forest Environments**|Lucas B. V. de Cordova et.al.|[2612.20047](http://arxiv.org/abs/2612.20047)|null|
 |**2026-12-12**|**AnyGSLoc: Primitive-Decoupled Visual Localization from Prebuilt Gaussian Scenes**|Qiyuan Shen et.al.|[2612.19983](http://arxiv.org/abs/2612.19983)|null|
 |**2026-12-11**|**Phoenix: Cooperative CPU-GPU Scheduling with Automatic Deadline Discovery for Reliable Physical AI Pipelines**|Vlad-Petru Nitu et.al.|[2612.19468](http://arxiv.org/abs/2612.19468)|null|
-|**2026-12-11**|**TokCap: All-in-Tokens Real-Time World-Grounded Video Motion Capture**|Jun Dong et.al.|[2612.19271](http://arxiv.org/abs/2612.19271)|null|
+|**2026-12-17**|**TokCap: All-in-Tokens Real-Time World-Grounded Video Motion Capture**|Jun Dong et.al.|[2612.19271](http://arxiv.org/abs/2612.19271)|null|
 |**2026-12-11**|**Dash3R: Learning and Evaluating In-the-wild Dashcam Odometry**|Pujith Kachana et.al.|[2612.18840](http://arxiv.org/abs/2612.18840)|null|
 |**2026-12-11**|**Edge-based Pose Optimization for 3D Foundation Models Revisited**|Mattia D'Urso et.al.|[2612.18375](http://arxiv.org/abs/2612.18375)|null|
 |**2026-12-11**|**Wide Area VISTA Extragalactic Survey (WAVES): photometric redshift catalogue and target selection for spectroscopy**|L. E. Suelves et.al.|[2612.18367](http://arxiv.org/abs/2612.18367)|null|
