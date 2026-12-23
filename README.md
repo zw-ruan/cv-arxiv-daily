@@ -3,7 +3,7 @@
 [![Stargazers][stars-shield]][stars-url]
 [![Issues][issues-shield]][issues-url]
 
-## Updated on 2026.12.21
+## Updated on 2026.12.23
 > Usage instructions: [here](./docs/README.md#usage)
 
 <details>
@@ -19,6 +19,11 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-22**|**DriveReGen: Generating Driving Scenes as Gaussians in Reconstruction Space**|Yiyuan Liang et.al.|[2612.36641](http://arxiv.org/abs/2612.36641)|null|
+|**2026-12-21**|**LOGIC: LiDAR-Only Geometric-Intensity Channel-based Drivable Area Estimation in Urban Environments**|Juan Luis Hortelano et.al.|[2612.34945](http://arxiv.org/abs/2612.34945)|null|
+|**2026-12-20**|**MapMT: Boosting Label Efficiency of Vectorized HD Map Construction via Semi-Supervised Learning**|Jonas Merkert et.al.|[2612.33195](http://arxiv.org/abs/2612.33195)|null|
+|**2026-12-19**|**mmGhost: Geometry-Guided Statistical Inference for Ghost Suppression and Reflector Mapping via Collaborative mmWave Radar**|Anirban Banik et.al.|[2612.32015](http://arxiv.org/abs/2612.32015)|null|
+|**2026-12-18**|**Scientifically Informed Generative AI (SIG-AI): Embedding Latent Physics in an Autoencoder for Allen-Cahn Phase Fields**|Emil Hovad et.al.|[2612.31495](http://arxiv.org/abs/2612.31495)|null|
 |**2026-12-15**|**LOGIC+: LiDAR-Only Geometric-Intensity Confidence Grids for Drivable Area Estimation**|Juan Luis Hortelano et.al.|[2612.24727](http://arxiv.org/abs/2612.24727)|null|
 |**2026-12-14**|**UniRM: A Universal Large Model for Multiband 3D Radio Map Construction**|Xinyue Jiang et.al.|[2612.21531](http://arxiv.org/abs/2612.21531)|null|
 |**2026-12-12**|**Virtual Scatterer Modeling for Double-Directional Angular Channel Knowledge Map Construction**|Zixiang Ren et.al.|[2612.19699](http://arxiv.org/abs/2612.19699)|null|
@@ -26,9 +31,9 @@
 |**2026-12-10**|**DONK: Multiplayer World Models with Generative World State**|Guian Fang et.al.|[2612.17162](http://arxiv.org/abs/2612.17162)|**[link](https://github.com/Enderfga/DONK)**|
 |**2026-12-10**|**SL-MAP: Leveraging Subjective Logic for Hierarchical HD Map Assessment in Autonomous Driving**|Stefan Orf et.al.|[2612.16599](http://arxiv.org/abs/2612.16599)|null|
 |**2026-12-09**|**RMAngle: Physics-Informed Learning for Angular Radio Map Construction and Beam Management**|Jiazhen Tan et.al.|[2612.14270](http://arxiv.org/abs/2612.14270)|null|
-|**2026-12-08**|**Separating Signal from Shortcuts: Negative Controls for Learning Dose-Response from Brain MRI After Glioblastoma Radiotherapy**|Arnav Shenoy et.al.|[2612.14068](http://arxiv.org/abs/2612.14068)|**[link](https://github.com/shenoy4365/signal-from-shortcuts)**|
+|**2026-12-08**|**Separating Signal from Shortcuts: Negative Controls for Learning Dose-Response from Brain MRI After Glioblastoma Radiotherapy**|Arnav Shenoy et.al.|[2612.14068](http://arxiv.org/abs/2612.14068)|null|
 |**2026-12-08**|**Approximate Bayesian inversion of geophysical data using flow maps**|Lin Zhou et.al.|[2612.13490](http://arxiv.org/abs/2612.13490)|null|
-|**2026-12-08**|**Advances in Neural Optimal Transport**|Théo Uscidda et.al.|[2612.12713](http://arxiv.org/abs/2612.12713)|null|
+|**2026-12-20**|**Advances in Neural Optimal Transport**|Théo Uscidda et.al.|[2612.12713](http://arxiv.org/abs/2612.12713)|null|
 |**2026-12-04**|**Finite determinacy for two-term complexes over completed basic algebras**|Jiarui Fei et.al.|[2612.06818](http://arxiv.org/abs/2612.06818)|null|
 |**2026-12-03**|**Complete post-Lie algebra structures for general $c$ -step nilpotent Lie algebras**|Jonas Deré et.al.|[2612.06089](http://arxiv.org/abs/2612.06089)|null|
 |**2026-12-03**|**FERN: Fourier Evidential Regression Network for Robotic Information Gathering**|Sourav Raxit et.al.|[2612.04879](http://arxiv.org/abs/2612.04879)|null|
@@ -64,24 +69,49 @@
 |**2026-11-02**|**Effective Optical Geometry and Holographic Phase Structure of a Magnetic AdS Black Hole**|Mohammad Ali S. Afshar et.al.|[2611.03749](http://arxiv.org/abs/2611.03749)|null|
 |**2026-11-02**|**Multi-User Precoding with Stacked Intelligent Metasurfaces via Neural Reparameterization**|Yongqiang Zhang et.al.|[2611.03398](http://arxiv.org/abs/2611.03398)|null|
 |**2026-10-31**|**Reasoning Across Scales: Learning Challenges and Opportunities for Immersive Technologies in Chip Design Education**|Satya Kamala Immidisetty et.al.|[2611.01361](http://arxiv.org/abs/2611.01361)|null|
-|**2026-10-31**|**Adaptive Land Units from Earth Embeddings**|Albert Alonso et.al.|[2611.01050](http://arxiv.org/abs/2611.01050)|null|
-|**2026-10-31**|**Pricing Today, Shaping Tomorrow: Contextual Dynamic Pricing in Purchase-Driven Evolving Systems**|Jinjiang Zou et.al.|[2611.00719](http://arxiv.org/abs/2611.00719)|null|
-|**2026-11-09**|**A Unified Benchmark for Aerial-Enhanced Autonomous Driving: The KITScenes Aerial Dataset**|Daniel Lengerer et.al.|[2610.40455](http://arxiv.org/abs/2610.40455)|null|
-|**2026-10-29**|**PriorMaskMap: Robust Online Vectorized Map Construction with Biased Priors**|Haoming Xu et.al.|[2610.39283](http://arxiv.org/abs/2610.39283)|null|
-|**2026-10-28**|**Fed-IGTD: A federated learning-based framework for tabular-to-image encoding**|David Chushig-Muzo et.al.|[2610.39008](http://arxiv.org/abs/2610.39008)|null|
-<p align=right>(<a href=#updated-on-20261221>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261223>back to top</a>)</p>
 
 ## Object Detection
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-22**|**FoVDet3D: Multi-Camera 3D Object Detection from UAVs without a Fixed 3D Output Region**|Sungjun Shin et.al.|[2612.36624](http://arxiv.org/abs/2612.36624)|null|
+|**2026-12-22**|**Scalable Multi-object Tracking with STARS: A Structured Trans-dimensional Rao-Blackwellised Gibbs Sampler**|Qing Li et.al.|[2612.36289](http://arxiv.org/abs/2612.36289)|null|
+|**2026-12-22**|**ManiOOV: Dual-Sided Manifold Learning for Few-Shot Out-of-Vocabulary Object Detection**|Chenghao Huang et.al.|[2612.36264](http://arxiv.org/abs/2612.36264)|null|
+|**2026-12-21**|**How Stable Are the Baselines? A Reproducibility and Generalization Audit of YOLO Detectors on SCB-Dataset3-S**|Tryfon Sivenas et.al.|[2612.35898](http://arxiv.org/abs/2612.35898)|null|
+|**2026-12-21**|**Each Camera Teaches the Other: Cross-Sensor Feature Prediction for Semi-Supervised Visible-Infrared Perception**|Prashant Pandey et.al.|[2612.34564](http://arxiv.org/abs/2612.34564)|null|
+|**2026-12-21**|**MLLM-guided Visible-Event Moving Object Detection with Motion-Discriminative Learning**|Qianjun Zhang et.al.|[2612.34218](http://arxiv.org/abs/2612.34218)|null|
+|**2026-12-21**|**SlidingPillar: Sliding-Window Attention in the BEV Transformer of PillarDETR for Real-Time 3D Object Detection**|Smit Kadvani et.al.|[2612.34213](http://arxiv.org/abs/2612.34213)|null|
+|**2026-12-21**|**DriveCache: On-Board Compute Caching for Scalable Vehicular Edge Computing Networks**|Suvarthi Sarkar et.al.|[2612.34149](http://arxiv.org/abs/2612.34149)|null|
+|**2026-12-20**|**LCD $^3$ : Layout-Conditioned Diffusion for Dataset Distillation in Object Detection**|Yue Cao et.al.|[2612.33631](http://arxiv.org/abs/2612.33631)|null|
+|**2026-12-20**|**Locating the Root Apex and Root-Filling End on Periapical Radiographs:Heatmap Regression Vs YOLO Baseline**|Muhammad Mustafa Shaha et.al.|[2612.33550](http://arxiv.org/abs/2612.33550)|null|
+|**2026-12-20**|**Beyond Single-Agent Tricks: Harnessing Multi-Agent Synergy for Self-Supervised Collaborative 3D Object Detection**|Junhao Xu et.al.|[2612.33297](http://arxiv.org/abs/2612.33297)|null|
+|**2026-12-20**|**Frequency and Structure Analysis of Black-Box Adversarial Perturbations for Object Detection**|Gang Min Kim et.al.|[2612.32919](http://arxiv.org/abs/2612.32919)|null|
+|**2026-12-20**|**Appearance and Structure-aligned Image Generation For Domain Adaptive Object Detection**|Zhu Xu et.al.|[2612.32887](http://arxiv.org/abs/2612.32887)|null|
+|**2026-12-20**|**AMGF3D: Adaptive Multi-scale Gated Fusion for Robust Indoor RGB-D 3D Object Detection**|Faisal Ahmed et.al.|[2612.32854](http://arxiv.org/abs/2612.32854)|null|
+|**2026-12-19**|**A2-VLA: Ambiguity-Awareness for Vision-Language-Action Policies**|Matthew Lisondra et.al.|[2612.32655](http://arxiv.org/abs/2612.32655)|null|
+|**2026-12-19**|**Evaluating the Resilience of Quantized DNN Models under Microscaling Data Formats**|Jinghao Wen et.al.|[2612.32523](http://arxiv.org/abs/2612.32523)|null|
+|**2026-12-15**|**Sensor Pixels, Not Input Pixels: Planning Flight Altitudes for Thermal Person Detection from UAVs in Search and Rescue**|Johannes Büttner et.al.|[2612.32479](http://arxiv.org/abs/2612.32479)|null|
+|**2026-12-17**|**Image segmentation under weak supervision with DNNs: New Augmentation Strategy for Analyzing digitized Historical Documents**|Rubén Martos et.al.|[2612.32396](http://arxiv.org/abs/2612.32396)|null|
+|**2026-12-16**|**QDTer: A quantized distilled ternary decomposition for onboard object detection on Nano-UAVs**|Phu-Truong Le et.al.|[2612.32390](http://arxiv.org/abs/2612.32390)|null|
+|**2026-12-19**|**Reframing GUI Grounding as Intent-Level Object Detection**|Sunqi Fan et.al.|[2612.32063](http://arxiv.org/abs/2612.32063)|null|
+|**2026-12-19**|**DRDF-Det: A Mixture-of-Experts Architecture for Aerial Object Detection**|Boqian Wen et.al.|[2612.31905](http://arxiv.org/abs/2612.31905)|null|
+|**2026-12-18**|**What Persists Across Directions? Shared Temporal Modeling for Event-Based Tiny Object Detection**|Wuzhou Quan et.al.|[2612.31763](http://arxiv.org/abs/2612.31763)|null|
+|**2026-12-18**|**Foveated Radar-Camera Fusion for Long-Range Object Detection**|David G. Shatwell et.al.|[2612.31747](http://arxiv.org/abs/2612.31747)|null|
+|**2026-12-18**|**Propose, Refine and Merge: A Cascade for Solar Filament Instance Segmentation**|Richmond Azumah et.al.|[2612.31520](http://arxiv.org/abs/2612.31520)|null|
+|**2026-12-18**|**A crash dataset of vehicles using L2+ driver assistance: time series and scene semantics**|Yijun Zhang et.al.|[2612.31463](http://arxiv.org/abs/2612.31463)|null|
+|**2026-12-18**|**PART++: A Physics-Aware Spatiotemporal Radar Transformer for Class-Agnostic Moving-Object Detection**|Yinghao Sun et.al.|[2612.31450](http://arxiv.org/abs/2612.31450)|null|
+|**2026-12-15**|**Open-Vocabulary Oriented Object Detection in Remote Sensing Imagery via Consistency-Guided Incomplete Annotation Handling**|Linxia Ji et.al.|[2612.31071](http://arxiv.org/abs/2612.31071)|null|
+|**2026-12-18**|**Trajectory-Aware Universal Adversarial Attack against Query-Based Multi-Object Tracking**|Yifan Hu et.al.|[2612.30853](http://arxiv.org/abs/2612.30853)|null|
+|**2026-12-18**|**Controllable Synthetic Data for Data-Efficient Object Detection**|Jose R. Peña-Seco et.al.|[2612.30551](http://arxiv.org/abs/2612.30551)|null|
+|**2026-12-18**|**Revisiting Point Cloud Representations Across Heterogeneous Sensors**|Laurenz Reichardt et.al.|[2612.30305](http://arxiv.org/abs/2612.30305)|null|
 |**2026-12-18**|**Spectral Perturbation based Active Learning for Tiny Object Detection**|Shreyangshu Bera et.al.|[2612.29998](http://arxiv.org/abs/2612.29998)|null|
 |**2026-12-17**|**SGNet: A Scan-then-Gaze Network for Efficient Moving Object Detection in Satellite Videos**|Hongge Li et.al.|[2612.28988](http://arxiv.org/abs/2612.28988)|null|
 |**2026-12-17**|**Region-of-Interest Warping for Efficient Semantic Segmentation of Driving Scenes**|Timo Bartels et.al.|[2612.28637](http://arxiv.org/abs/2612.28637)|null|
 |**2026-12-17**|**Objectness-Guided Adaptive Patch Tokenization for Efficient 3D Object Detection and Tracking**|Theo Zimmermann et.al.|[2612.28607](http://arxiv.org/abs/2612.28607)|null|
 |**2026-12-17**|**Point Taken, Nuclei Missed: Evaluating Vision-Language Models for Ki67-Stained Nucleus Detection**|Ana Beatriz Vieira et.al.|[2612.28369](http://arxiv.org/abs/2612.28369)|null|
 |**2026-12-17**|**Trail Detection in night sky images on HPC**|Olivier Parisot et.al.|[2612.28171](http://arxiv.org/abs/2612.28171)|null|
-|**2026-12-17**|**Seek Before Fusion: Adaptive Thermal Retrieval for Unaligned RGB-T Salient Object Detection**|Kunpeng Wang et.al.|[2612.28143](http://arxiv.org/abs/2612.28143)|null|
+|**2026-12-22**|**Seek Before Fusion: Adaptive Thermal Retrieval for Unaligned RGB-T Salient Object Detection**|Kunpeng Wang et.al.|[2612.28143](http://arxiv.org/abs/2612.28143)|null|
 |**2026-12-17**|**SeaRaV: A Maritime Radar-Vision Benchmark and a Radar-Centric Fusion Framework for Vessel Detection**|Kun Zuo et.al.|[2612.28132](http://arxiv.org/abs/2612.28132)|null|
 |**2026-12-17**|**Not All Features Need Fusion: Rethinking Physical Complementarity in RGB-T Object Detection**|Duanni Meng et.al.|[2612.28114](http://arxiv.org/abs/2612.28114)|null|
 |**2026-12-17**|**Connecting the Points: Trajectory-Constrained Inference for Event-Based Tiny Object Detection**|Wuzhou Quan et.al.|[2612.28083](http://arxiv.org/abs/2612.28083)|null|
@@ -95,42 +125,25 @@
 |**2026-12-15**|**Frequency-Aware Spatial Alignment for Oriented Object Detection in Remote Sensing Images**|Changyu Gu et.al.|[2612.24041](http://arxiv.org/abs/2612.24041)|null|
 |**2026-12-15**|**Enhancing Trust in Automated Banking: An Explainable Deep Learning Approach to Forged Cheque Signature Verification**|Gopinath Behera et.al.|[2612.23970](http://arxiv.org/abs/2612.23970)|null|
 |**2026-12-15**|**Hierarchy-Guided Query Learning with Localization-Aware Selection for Open-Vocabulary Object Detection**|Jingzhou Chen et.al.|[2612.23887](http://arxiv.org/abs/2612.23887)|null|
-|**2026-12-15**|**Multi-Source Adaptive Fusion for Improving the Explainability of Object Detection Models: A Multi-Criteria Framework for YOLOv8**|FatemehSadat Seyedmomeni et.al.|[2612.23862](http://arxiv.org/abs/2612.23862)|null|
-|**2026-12-15**|**Open Perception Error Models for Connected and Autonomous Driving**|Luca Lusvarghi et.al.|[2612.23484](http://arxiv.org/abs/2612.23484)|null|
-|**2026-12-14**|**YOLOEZ: A Graphical Interface for Data Labeling, Training, and Inference with YOLO**|Michael Holm et.al.|[2612.22727](http://arxiv.org/abs/2612.22727)|null|
-|**2026-12-14**|**Robustness and Out-of-Distribution Generalization in Object Detection and Instance Segmentation Models**|Johannes Theodoridis et.al.|[2612.22626](http://arxiv.org/abs/2612.22626)|null|
-|**2026-12-14**|**Development of a Low-Cost 3D-Printed Four-Degree-of-Freedom Delta Robot as a Multidisciplinary Engineering Education Platform**|Zhen Gao et.al.|[2612.22352](http://arxiv.org/abs/2612.22352)|null|
-|**2026-12-14**|**Aligning Box Coordinates with Geometry for Generative Oriented Object Detection**|Chengfeng Liu et.al.|[2612.21767](http://arxiv.org/abs/2612.21767)|null|
-|**2026-12-14**|**Real-Time Underwater Object Detection: A Rigorous Benchmark of Onboard vs. Offboard Deployment for Autonomous Robots**|Rawda Alsamahi et.al.|[2612.21759](http://arxiv.org/abs/2612.21759)|null|
-|**2026-12-13**|**Milliseconds Matter: Pushing YOLO to the Limit for Real-time Object Detection**|Çağlayan Can Çakırgöz et.al.|[2612.20960](http://arxiv.org/abs/2612.20960)|null|
-|**2026-12-13**|**DBOD: Drift-Budgeted Source-Free Few-Shot Object Detection**|Duc Thanh Nguyen et.al.|[2612.20793](http://arxiv.org/abs/2612.20793)|null|
-|**2026-12-12**|**Enhancing RT-DETR Efficiency with Mixture of Experts Approach and Matrix Decomposition**|Thanh-Thien Nguyen et.al.|[2612.20065](http://arxiv.org/abs/2612.20065)|null|
-|**2026-12-12**|**Tailored Teaching: Parameter-Subset Optimization for Cross-Architecture Knowledge Distillation**|Jiangcheng Song et.al.|[2612.19647](http://arxiv.org/abs/2612.19647)|null|
-|**2026-12-12**|**Mask First, Attribute Second: Training-free Joint Salient and Camouflaged Object Detection**|Zhuo Dong et.al.|[2612.19573](http://arxiv.org/abs/2612.19573)|null|
-|**2026-12-11**|**LiveSpace: Online Spatial Memory and Real-Time Reasoning for Streaming Spatial Intelligence**|Youngbeom Yoo et.al.|[2612.18693](http://arxiv.org/abs/2612.18693)|null|
-|**2026-12-11**|**Redshift slices without object catalogs: a learned transformation of the SPHEREx spectral cube**|Anže Slosar et.al.|[2612.18664](http://arxiv.org/abs/2612.18664)|null|
-|**2026-12-11**|**DAMoE-DETR: Adaptive Mixture-of-Experts Feature Transformation for Density-Heterogeneous Tiny Object Detection**|Chao Dong et.al.|[2612.18621](http://arxiv.org/abs/2612.18621)|null|
-|**2026-12-11**|**Monocular Vision-Based Flood Depth Assessment for Autonomous Aerial Search and Rescue: A Unified Segmentation and Depth Estimation Framework**|Zarin Anjum Madhiha et.al.|[2612.18392](http://arxiv.org/abs/2612.18392)|null|
-|**2026-12-11**|**From single junctions to networks: margination of rigid particles in blood flow in a low-cost biomimetic microvascular network-on-a-chip**|Mehdi Abbasi et.al.|[2612.18283](http://arxiv.org/abs/2612.18283)|null|
-|**2026-12-11**|**SCOUT: A Robot-Aware Deployment Framework for Open-Vocabulary Detection on Resource-Constrained Mobile Robots**|Abdul Basit et.al.|[2612.18078](http://arxiv.org/abs/2612.18078)|null|
-|**2026-12-11**|**CamoPoint: Learning Mask-Aware Corrective Point Prompting for Camouflaged Object Detection**|Yanfeng Liu et.al.|[2612.18055](http://arxiv.org/abs/2612.18055)|null|
-|**2026-12-11**|**FAU CAAI at FathomNetCLEF 2026: Multi-Architecture Ensembling with Distribution-Aware Test-Time Augmentation**|Dan Zimmerman et.al.|[2612.17893](http://arxiv.org/abs/2612.17893)|null|
-|**2026-12-10**|**Preserving Open-Vocabulary Semantics in Binary Head One-Stage Detectors**|Baichen Fan et.al.|[2612.16873](http://arxiv.org/abs/2612.16873)|null|
-|**2026-12-10**|**FlyRouter: Measured Fly Motion Circuits as Routing Priors for Video Object Detection**|Abhineet Kumar Pandey et.al.|[2612.16211](http://arxiv.org/abs/2612.16211)|null|
-|**2026-12-10**|**RECON: A Recover-and-Convert Network for RGBT Tiny Object Detection**|Peiran Peng et.al.|[2612.16106](http://arxiv.org/abs/2612.16106)|null|
-|**2026-12-10**|**FOLIA: A Vision-Language Foundation Model for Plant Disease Image Analysis**|Khang Nguyen Quoc et.al.|[2612.15949](http://arxiv.org/abs/2612.15949)|null|
-|**2026-12-09**|**An Adaptive Multi-Agent Framework for Decentralized Bounding-Box Fusion in Object Detection**|Alaa Daoud et.al.|[2612.15425](http://arxiv.org/abs/2612.15425)|null|
-|**2026-12-09**|**Unleashing SNNs for Object Detection with Time-Modulated Neuron and Dual-Stream Spiking Attention**|Jianshu Zhang et.al.|[2612.14713](http://arxiv.org/abs/2612.14713)|null|
-|**2026-12-09**|**SRCE: Sensor-Relative Context Encoding for Ultra-Sparse LiDAR Object Detection**|Xin Zhao et.al.|[2612.14576](http://arxiv.org/abs/2612.14576)|null|
-|**2026-12-09**|**H2-DETR: Hierarchical Hybrid Vision Transformer for Real-Time Object Detection**|Longfei Liu et.al.|[2612.14489](http://arxiv.org/abs/2612.14489)|null|
-|**2026-12-09**|**Parameter Efficient Domain Adaptive Object Detection via Noise-Guided Layer Selection**|Tzuhsuan Huang et.al.|[2612.14474](http://arxiv.org/abs/2612.14474)|null|
-|**2026-12-09**|**UniTabBank: A Large Scale Multi-Lingual, Multi-Layout, Multi-Type, Multi-Format Dataset for Table Detection**|Ajoy Mondal et.al.|[2612.14386](http://arxiv.org/abs/2612.14386)|**[link](https://github.com/ajoymondal/UniTabDet)**|
-<p align=right>(<a href=#updated-on-20261221>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261223>back to top</a>)</p>
 
 ## SLAM/SFM
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-22**|**Identifying Semantic Changes Across Arbitrary Resolutions**|Yuan Luo et.al.|[2612.36230](http://arxiv.org/abs/2612.36230)|null|
+|**2026-12-21**|**DMap: Efficient Dense Matching and Bundle Adjustment for Accurate 3D Reconstruction**|Xudong Jiang et.al.|[2612.35478](http://arxiv.org/abs/2612.35478)|null|
+|**2026-12-21**|**RewriteSLAM: Rewriting Visual Memory for a Changing World**|Chang Sun et.al.|[2612.34614](http://arxiv.org/abs/2612.34614)|null|
+|**2026-12-21**|**Multipath-Based SLAM With Gated Cross-Base-Station Extrinsic Feedback**|Zhibo Duan et.al.|[2612.34506](http://arxiv.org/abs/2612.34506)|null|
+|**2026-12-21**|**HistGeo-SLAM: Reliable Historical Geometry Fusion for Underwater Gaussian Splatting SLAM**|Xuanwei An et.al.|[2612.34292](http://arxiv.org/abs/2612.34292)|null|
+|**2026-12-21**|**Toward Autonomous Navigation for Agriculture Robots in Orchard Farming**|Cong-Thanh Vu et.al.|[2612.33983](http://arxiv.org/abs/2612.33983)|null|
+|**2026-12-20**|**MPGS-SLAM: Robust Metric Gaussian Splatting SLAM from a Single Plenoptic Camera**|Qing Cheng et.al.|[2612.33696](http://arxiv.org/abs/2612.33696)|null|
+|**2026-12-20**|**Joint Global Camera Calibration and Gravity Refinement from Learned Priors**|Daniil Sinitsyn et.al.|[2612.33626](http://arxiv.org/abs/2612.33626)|null|
+|**2026-12-20**|**ZIPP: Fast and Pixel-Precise Refinement of 3D Reconstructions**|Tianhan Xu et.al.|[2612.33552](http://arxiv.org/abs/2612.33552)|null|
+|**2026-12-19**|**Enhancing 3D Visual SLAM via Roadside Infrastructure and Cloud-aggregated References**|Jiahe Cui et.al.|[2612.32457](http://arxiv.org/abs/2612.32457)|null|
+|**2026-12-19**|**Inspect-IL: Memory-Augmented Imitation Learning for Autonomous Infrastructure Inspection**|Sunwoong Choi et.al.|[2612.32036](http://arxiv.org/abs/2612.32036)|null|
+|**2026-12-18**|**WebSfM: photogrammetry in a browser tab**|Felix Dahle et.al.|[2612.31255](http://arxiv.org/abs/2612.31255)|null|
+|**2026-12-18**|**MiND-SLAM: A Microcontroller-deployable Neural Dense SLAM**|Luca Crupi et.al.|[2612.30703](http://arxiv.org/abs/2612.30703)|null|
 |**2026-12-17**|**Conscious Frontier Analysis Model: Learning-Based Path Planning for PointGoal Navigation**|Shri Harish Manoharan et.al.|[2612.29779](http://arxiv.org/abs/2612.29779)|null|
 |**2026-12-17**|**Training Thermodynamic Language Models for Code by Semantic Mutational Learning**|Sai T. Reddy et.al.|[2612.29391](http://arxiv.org/abs/2612.29391)|null|
 |**2026-12-17**|**MoM: Metric World Mapping on Maps**|Hengyi Wang et.al.|[2612.28885](http://arxiv.org/abs/2612.28885)|null|
@@ -168,20 +181,7 @@
 |**2026-12-09**|**Learning to find printed layers in concrete point clouds**|Honghui Du et.al.|[2612.14293](http://arxiv.org/abs/2612.14293)|null|
 |**2026-12-09**|**Geometric quality assessment of 3D-printed concrete using structure from motion point clouds**|Honghui Du et.al.|[2612.14292](http://arxiv.org/abs/2612.14292)|null|
 |**2026-12-08**|**Tartan*: Scaling Multimodal Perception with 100h of Radar, Thermal, and Event Data**|Jui-Te Huang et.al.|[2612.14077](http://arxiv.org/abs/2612.14077)|null|
-|**2026-12-08**|**C-WARP: Confidence-Aware World-Action-Reward Prediction for Long-Range Visual Servoing on Nonholonomic Robots**|Sumin Hu et.al.|[2612.13812](http://arxiv.org/abs/2612.13812)|null|
-|**2026-12-08**|**AERIS-SLAM: Active-Emitter Robust Infrared Structural SLAM for Extreme Low-Light Scenes**|Nathan Shankar et.al.|[2612.13533](http://arxiv.org/abs/2612.13533)|null|
-|**2026-12-13**|**Journey Dataset: Connecting Scenes and Motion Along a 400km Walk**|Nedko Savov et.al.|[2612.12714](http://arxiv.org/abs/2612.12714)|null|
-|**2026-12-07**|**The Lunar Underground eXplorer (LUX) Mission Concept**|Gilly Elor et.al.|[2612.11968](http://arxiv.org/abs/2612.11968)|null|
-|**2026-12-07**|**FootAnchor: Gait-Grounded Metric Scale Refinement for Online 3D Mesh Recovery**|Ti Wang et.al.|[2612.11369](http://arxiv.org/abs/2612.11369)|null|
-|**2026-12-07**|**RGB SLAM with Deep Flow Priors and Per-Pixel Planar Gaussian Representations**|Pengchong Hu et.al.|[2612.11255](http://arxiv.org/abs/2612.11255)|**[link](https://github.com/MachinePerceptionLab/FlowPlanar-SLAM)**|
-|**2026-12-07**|**TSDF Surface Verification in Stereo SLAM**|Artemii Mavlitov et.al.|[2612.11133](http://arxiv.org/abs/2612.11133)|null|
-|**2026-12-07**|**Structure-from-Motion by Looping a Feedforward Transformer**|Linfei Pan et.al.|[2612.10865](http://arxiv.org/abs/2612.10865)|**[link](https://github.com/facebookresearch/loopmap)**|
-|**2026-12-07**|**ROLLER: Unlocking 3D SLAM for Underwater Robots with a Rotating Forward Looking Sonar**|Simon Archieri et.al.|[2612.10819](http://arxiv.org/abs/2612.10819)|null|
-|**2026-11-24**|**InRaST: Accelerating Gaussian-Splatting SLAM with In-Rasteriser Second-Order Tracking**|Haichuan Li et.al.|[2612.10725](http://arxiv.org/abs/2612.10725)|null|
-|**2026-12-06**|**Unveiling the Quenching Mode of Dwarf Galaxies Beyond Redshift z = 1 with JWST Image Stacking**|Yubin Li et.al.|[2612.09424](http://arxiv.org/abs/2612.09424)|null|
-|**2026-12-09**|**EgoMax3D: Evidence-Guided Correction of High-Uncertainty Joints for Egocentric Full-Body 3D Reconstruction**|Lu Dong et.al.|[2612.09386](http://arxiv.org/abs/2612.09386)|null|
-|**2026-12-04**|**Benchmarking Radio-Frequency Rendering with Large-Scale Multi-Band Real-World Measurements**|Jiaying Du et.al.|[2612.08298](http://arxiv.org/abs/2612.08298)|null|
-<p align=right>(<a href=#updated-on-20261221>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261223>back to top</a>)</p>
 
 [contributors-shield]: https://img.shields.io/github/contributors/Vincentqyw/cv-arxiv-daily.svg?style=for-the-badge
 [contributors-url]: https://github.com/Vincentqyw/cv-arxiv-daily/graphs/contributors
