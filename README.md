@@ -3,7 +3,7 @@
 [![Stargazers][stars-shield]][stars-url]
 [![Issues][issues-shield]][issues-url]
 
-## Updated on 2026.12.25
+## Updated on 2026.12.27
 > Usage instructions: [here](./docs/README.md#usage)
 
 <details>
@@ -19,6 +19,8 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-24**|**Learning to Predict Subsurface Quantities of Interest from Their Own Histories**|Xuqi Zhang et.al.|[2612.41216](http://arxiv.org/abs/2612.41216)|**[link](https://github.com/XZhang-2021/Learning-to-Predict-Subsurface-Quantities-of-Interest-from-Their-Own-Histories)**|
+|**2026-12-24**|**Shared Sparse Semantic IDs for Autoregressive and Parallel Generative Recommendation**|Fengshi Zhang et.al.|[2612.41137](http://arxiv.org/abs/2612.41137)|null|
 |**2026-12-24**|**Maps as Claims: OpenMapTrust for Verifying Open Vector Maps Against Earth Observation Evidence**|Yuzhe Sun et.al.|[2612.40468](http://arxiv.org/abs/2612.40468)|**[link](https://github.com/hityzsun/OpenMapTrust)**|
 |**2026-12-23**|**UAV-MapVQA: Evaluating Foundation Models on Instance-to-Entity Grounding Question Answering across UAV Imagery and Vector Maps**|Zhiyun Deng et.al.|[2612.38404](http://arxiv.org/abs/2612.38404)|null|
 |**2026-12-22**|**Multi-BF: Multi-candidate Beyond-View Vectorized Map Generation**|Clara Gomez et.al.|[2612.37314](http://arxiv.org/abs/2612.37314)|null|
@@ -67,14 +69,14 @@
 |**2026-11-09**|**ReVMap: Vectorized Global Mapping via Connectivity-Aware Local Map Fusion**|Hongjae Shin et.al.|[2611.12346](http://arxiv.org/abs/2611.12346)|null|
 |**2026-11-06**|**Function-Space Certification for Neural Operators**|Ryan Hsiang et.al.|[2611.09038](http://arxiv.org/abs/2611.09038)|null|
 |**2026-11-05**|**Cantor's onion: a uniformly quasiregular map whose Julia set is a Cantor set of spheres**|Alastair N. Fletcher et.al.|[2611.08773](http://arxiv.org/abs/2611.08773)|null|
-|**2026-11-13**|**BEVCast: Path-Adaptive BEV for Efficient End-to-End Autonomous Driving**|Qiren Wang et.al.|[2611.08631](http://arxiv.org/abs/2611.08631)|null|
-|**2026-11-27**|**Arctic-SAR: A Cross-Sensor RADARSAT Constellation Mission and Sentinel-1 Dataset and Fusion Benchmark for Multi-Task Sea Ice Mapping**|Niloofar Azad et.al.|[2611.08533](http://arxiv.org/abs/2611.08533)|null|
-<p align=right>(<a href=#updated-on-20261225>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261227>back to top</a>)</p>
 
 ## Object Detection
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-24**|**$S^2$ -POEM: Spiking Sparse Networks with Polarity-Encoded Motion Learning for Event-Based Small Object Detection**|Rongsheng Xie et.al.|[2612.41171](http://arxiv.org/abs/2612.41171)|null|
+|**2026-12-24**|**Physics-Guided Parameter-Efficient Visible-to-Infrared Image Translation with Dual Inference Calibration**|Jingqi Hou et.al.|[2612.41124](http://arxiv.org/abs/2612.41124)|null|
 |**2026-12-24**|**Reference-guided Video Camouflaged Object Detection**|Xin Zhang et.al.|[2612.40792](http://arxiv.org/abs/2612.40792)|null|
 |**2026-12-24**|**DeCoRF-Net: Depth Consistency Enhancement and Cross-Modal Residual Fusion for Small Object Detection in UAV Imagery**|Jinqi Bai et.al.|[2612.40617](http://arxiv.org/abs/2612.40617)|null|
 |**2026-12-23**|**AlignDet: Adaptive Geometric Alignment for High-IoU Object Detection**|Yihao Yang et.al.|[2612.39426](http://arxiv.org/abs/2612.39426)|null|
@@ -123,14 +125,16 @@
 |**2026-12-22**|**SeaRaV: A Maritime Radar-Vision Benchmark and a Radar-Centric Fusion Framework for Vessel Detection**|Kun Zuo et.al.|[2612.28132](http://arxiv.org/abs/2612.28132)|null|
 |**2026-12-17**|**Not All Features Need Fusion: Rethinking Physical Complementarity in RGB-T Object Detection**|Duanni Meng et.al.|[2612.28114](http://arxiv.org/abs/2612.28114)|null|
 |**2026-12-17**|**Connecting the Points: Trajectory-Constrained Inference for Event-Based Tiny Object Detection**|Wuzhou Quan et.al.|[2612.28083](http://arxiv.org/abs/2612.28083)|null|
-|**2026-12-17**|**Advantage-Guided Query Policy Optimization for Incremental Vision-Language Object Detection**|Huaijie Wang et.al.|[2612.27992](http://arxiv.org/abs/2612.27992)|null|
-|**2026-12-16**|**PGFDet: Native Polar-Domain Geometric Fusion for Underwater RGB-Sonar Object Detection**|Yi Xu et.al.|[2612.26023](http://arxiv.org/abs/2612.26023)|null|
-<p align=right>(<a href=#updated-on-20261225>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261227>back to top</a>)</p>
 
 ## SLAM/SFM
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-24**|**GeoMo: Geometry Is Enough for Camera-Motion Recognition**|Zeteng Lin et.al.|[2612.41154](http://arxiv.org/abs/2612.41154)|null|
+|**2026-12-24**|**HyViGS-SLAM: Hybrid Gaussian Splatting SLAM with Classical Visual-Inertial Estimation and Geometric Foundation Model**|Junxiang Pang et.al.|[2612.41122](http://arxiv.org/abs/2612.41122)|null|
+|**2026-12-24**|**AdaFF-SLAM: Dense Monocular SLAM with Adaptive Feed-forward Mapping**|Lipu Zhou et.al.|[2612.41073](http://arxiv.org/abs/2612.41073)|null|
+|**2026-12-24**|**Semantic-ATDOM: Open-Vocabulary Semantic Active TDOM Generation from UAV Imagery**|Wanyun Li et.al.|[2612.40864](http://arxiv.org/abs/2612.40864)|null|
 |**2026-12-24**|**Semi-Supervised Inverse Dynamics Models: Labeling Human Videos with Robot Actions**|Junsung Park et.al.|[2612.40520](http://arxiv.org/abs/2612.40520)|null|
 |**2026-12-24**|**NeuROAM: A Dataset for Large-Scale, Heterogeneous, Multi-Robot SLAM with Real Communication Measurements**|Aniket Gupta et.al.|[2612.40204](http://arxiv.org/abs/2612.40204)|null|
 |**2026-12-23**|**Blink: Efficient Egocentric Video Labeling for Robot Foundation Models**|Runyu Lu et.al.|[2612.40092](http://arxiv.org/abs/2612.40092)|null|
@@ -177,11 +181,7 @@
 |**2026-12-11**|**Dash3R: Learning and Evaluating In-the-wild Dashcam Odometry**|Pujith Kachana et.al.|[2612.18840](http://arxiv.org/abs/2612.18840)|null|
 |**2026-12-11**|**Edge-based Pose Optimization for 3D Foundation Models Revisited**|Mattia D'Urso et.al.|[2612.18375](http://arxiv.org/abs/2612.18375)|null|
 |**2026-12-11**|**Wide Area VISTA Extragalactic Survey (WAVES): photometric redshift catalogue and target selection for spectroscopy**|L. E. Suelves et.al.|[2612.18367](http://arxiv.org/abs/2612.18367)|null|
-|**2026-12-11**|**Training-Free Open-Vocabulary Dense Mapping with Exchanged Semantic-Geometric Proposal-Verification**|Siqi Tan et.al.|[2612.17922](http://arxiv.org/abs/2612.17922)|null|
-|**2026-12-11**|**Enabling VGGT for Pose-Free Sparse-View 3D Gaussian Splatting**|Mahmoud Chick Zaouali et.al.|[2612.17828](http://arxiv.org/abs/2612.17828)|null|
-|**2026-12-10**|**Quantised GBP: Information Theoretic Compression For Multi-Robot Communication**|Tom Yates et.al.|[2612.17096](http://arxiv.org/abs/2612.17096)|null|
-|**2026-12-10**|**Adapting Speech Foundation Models for Target-Speaker ASR via Prefix-Based Enrollment-Mixture Attention**|Yushi Wang et.al.|[2612.17066](http://arxiv.org/abs/2612.17066)|null|
-<p align=right>(<a href=#updated-on-20261225>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261227>back to top</a>)</p>
 
 [contributors-shield]: https://img.shields.io/github/contributors/Vincentqyw/cv-arxiv-daily.svg?style=for-the-badge
 [contributors-url]: https://github.com/Vincentqyw/cv-arxiv-daily/graphs/contributors

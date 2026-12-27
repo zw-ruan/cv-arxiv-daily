@@ -7,13 +7,15 @@ layout: default
 [![Stargazers][stars-shield]][stars-url]
 [![Issues][issues-shield]][issues-url]
 
-## Updated on 2026.12.25
+## Updated on 2026.12.27
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## HD Map Construction
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-24**|**Learning to Predict Subsurface Quantities of Interest from Their Own Histories**|Xuqi Zhang et.al.|[2612.41216](http://arxiv.org/abs/2612.41216)|**[link](https://github.com/XZhang-2021/Learning-to-Predict-Subsurface-Quantities-of-Interest-from-Their-Own-Histories)**|
+|**2026-12-24**|**Shared Sparse Semantic IDs for Autoregressive and Parallel Generative Recommendation**|Fengshi Zhang et.al.|[2612.41137](http://arxiv.org/abs/2612.41137)|null|
 |**2026-12-24**|**Maps as Claims: OpenMapTrust for Verifying Open Vector Maps Against Earth Observation Evidence**|Yuzhe Sun et.al.|[2612.40468](http://arxiv.org/abs/2612.40468)|**[link](https://github.com/hityzsun/OpenMapTrust)**|
 |**2026-12-23**|**UAV-MapVQA: Evaluating Foundation Models on Instance-to-Entity Grounding Question Answering across UAV Imagery and Vector Maps**|Zhiyun Deng et.al.|[2612.38404](http://arxiv.org/abs/2612.38404)|null|
 |**2026-12-22**|**Multi-BF: Multi-candidate Beyond-View Vectorized Map Generation**|Clara Gomez et.al.|[2612.37314](http://arxiv.org/abs/2612.37314)|null|
@@ -329,6 +331,8 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-24**|**$S^2$ -POEM: Spiking Sparse Networks with Polarity-Encoded Motion Learning for Event-Based Small Object Detection**|Rongsheng Xie et.al.|[2612.41171](http://arxiv.org/abs/2612.41171)|null|
+|**2026-12-24**|**Physics-Guided Parameter-Efficient Visible-to-Infrared Image Translation with Dual Inference Calibration**|Jingqi Hou et.al.|[2612.41124](http://arxiv.org/abs/2612.41124)|null|
 |**2026-12-24**|**Reference-guided Video Camouflaged Object Detection**|Xin Zhang et.al.|[2612.40792](http://arxiv.org/abs/2612.40792)|null|
 |**2026-12-24**|**DeCoRF-Net: Depth Consistency Enhancement and Cross-Modal Residual Fusion for Small Object Detection in UAV Imagery**|Jinqi Bai et.al.|[2612.40617](http://arxiv.org/abs/2612.40617)|null|
 |**2026-12-23**|**AlignDet: Adaptive Geometric Alignment for High-IoU Object Detection**|Yihao Yang et.al.|[2612.39426](http://arxiv.org/abs/2612.39426)|null|
@@ -1807,6 +1811,10 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-24**|**GeoMo: Geometry Is Enough for Camera-Motion Recognition**|Zeteng Lin et.al.|[2612.41154](http://arxiv.org/abs/2612.41154)|null|
+|**2026-12-24**|**HyViGS-SLAM: Hybrid Gaussian Splatting SLAM with Classical Visual-Inertial Estimation and Geometric Foundation Model**|Junxiang Pang et.al.|[2612.41122](http://arxiv.org/abs/2612.41122)|null|
+|**2026-12-24**|**AdaFF-SLAM: Dense Monocular SLAM with Adaptive Feed-forward Mapping**|Lipu Zhou et.al.|[2612.41073](http://arxiv.org/abs/2612.41073)|null|
+|**2026-12-24**|**Semantic-ATDOM: Open-Vocabulary Semantic Active TDOM Generation from UAV Imagery**|Wanyun Li et.al.|[2612.40864](http://arxiv.org/abs/2612.40864)|null|
 |**2026-12-24**|**Semi-Supervised Inverse Dynamics Models: Labeling Human Videos with Robot Actions**|Junsung Park et.al.|[2612.40520](http://arxiv.org/abs/2612.40520)|null|
 |**2026-12-24**|**NeuROAM: A Dataset for Large-Scale, Heterogeneous, Multi-Robot SLAM with Real Communication Measurements**|Aniket Gupta et.al.|[2612.40204](http://arxiv.org/abs/2612.40204)|null|
 |**2026-12-23**|**Blink: Efficient Egocentric Video Labeling for Robot Foundation Models**|Runyu Lu et.al.|[2612.40092](http://arxiv.org/abs/2612.40092)|null|
