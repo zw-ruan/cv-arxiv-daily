@@ -3,7 +3,7 @@
 [![Stargazers][stars-shield]][stars-url]
 [![Issues][issues-shield]][issues-url]
 
-## Updated on 2026.12.27
+## Updated on 2026.12.28
 > Usage instructions: [here](./docs/README.md#usage)
 
 <details>
@@ -69,7 +69,7 @@
 |**2026-11-09**|**ReVMap: Vectorized Global Mapping via Connectivity-Aware Local Map Fusion**|Hongjae Shin et.al.|[2611.12346](http://arxiv.org/abs/2611.12346)|null|
 |**2026-11-06**|**Function-Space Certification for Neural Operators**|Ryan Hsiang et.al.|[2611.09038](http://arxiv.org/abs/2611.09038)|null|
 |**2026-11-05**|**Cantor's onion: a uniformly quasiregular map whose Julia set is a Cantor set of spheres**|Alastair N. Fletcher et.al.|[2611.08773](http://arxiv.org/abs/2611.08773)|null|
-<p align=right>(<a href=#updated-on-20261227>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261228>back to top</a>)</p>
 
 ## Object Detection
 
@@ -125,7 +125,7 @@
 |**2026-12-22**|**SeaRaV: A Maritime Radar-Vision Benchmark and a Radar-Centric Fusion Framework for Vessel Detection**|Kun Zuo et.al.|[2612.28132](http://arxiv.org/abs/2612.28132)|null|
 |**2026-12-17**|**Not All Features Need Fusion: Rethinking Physical Complementarity in RGB-T Object Detection**|Duanni Meng et.al.|[2612.28114](http://arxiv.org/abs/2612.28114)|null|
 |**2026-12-17**|**Connecting the Points: Trajectory-Constrained Inference for Event-Based Tiny Object Detection**|Wuzhou Quan et.al.|[2612.28083](http://arxiv.org/abs/2612.28083)|null|
-<p align=right>(<a href=#updated-on-20261227>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261228>back to top</a>)</p>
 
 ## SLAM/SFM
 
@@ -181,7 +181,7 @@
 |**2026-12-11**|**Dash3R: Learning and Evaluating In-the-wild Dashcam Odometry**|Pujith Kachana et.al.|[2612.18840](http://arxiv.org/abs/2612.18840)|null|
 |**2026-12-11**|**Edge-based Pose Optimization for 3D Foundation Models Revisited**|Mattia D'Urso et.al.|[2612.18375](http://arxiv.org/abs/2612.18375)|null|
 |**2026-12-11**|**Wide Area VISTA Extragalactic Survey (WAVES): photometric redshift catalogue and target selection for spectroscopy**|L. E. Suelves et.al.|[2612.18367](http://arxiv.org/abs/2612.18367)|null|
-<p align=right>(<a href=#updated-on-20261227>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261228>back to top</a>)</p>
 
 [contributors-shield]: https://img.shields.io/github/contributors/Vincentqyw/cv-arxiv-daily.svg?style=for-the-badge
 [contributors-url]: https://github.com/Vincentqyw/cv-arxiv-daily/graphs/contributors
