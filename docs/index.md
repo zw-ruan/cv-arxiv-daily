@@ -7,13 +7,15 @@ layout: default
 [![Stargazers][stars-shield]][stars-url]
 [![Issues][issues-shield]][issues-url]
 
-## Updated on 2026.12.31
+## Updated on 2027.01.01
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## HD Map Construction
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-31**|**Discovering Sequential Color Encodings for Machine Map Reading through Vision-Language Model Feedback**|Chengyun Zhou et.al.|[2612.49971](http://arxiv.org/abs/2612.49971)|null|
+|**2026-12-31**|**3DCKMDiff: Efficient 3D CKM Construction for Low-Altitude Urban Environments via 2D Diffusion and Environmental Fine-Tuning**|Haotian Rong et.al.|[2612.49670](http://arxiv.org/abs/2612.49670)|null|
 |**2026-12-29**|**Saliency-Guided Dual Watermarking in Multi-Resolution 3D Meshes for Secure HD Map Transmission in V2X Networks**|Mohamed Hamidi et.al.|[2612.46853](http://arxiv.org/abs/2612.46853)|null|
 |**2026-12-30**|**OmniNWM-fast: Real-Time Interactive 4D World Modeling for Autonomous Driving**|Bohan Li et.al.|[2612.46525](http://arxiv.org/abs/2612.46525)|null|
 |**2026-12-28**|**WanDrive: Factorized Conditioning for Multi-View Driving Video Generation**|Zihang Li et.al.|[2612.44723](http://arxiv.org/abs/2612.44723)|**[link](https://github.com/TealCloud/WanDrive)**|
@@ -334,6 +336,11 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-31**|**DualRepNet: Exploiting Complementary Evidence for Event-Based Tiny Object Detection**|Jaekyeong Choi et.al.|[2612.50796](http://arxiv.org/abs/2612.50796)|null|
+|**2026-12-31**|**Beyond Attacker Identification: Robust Collaborative Perception via Benign Adversarial Perturbation**|Hantang Ye et.al.|[2612.50442](http://arxiv.org/abs/2612.50442)|null|
+|**2026-12-31**|**SFI-YOLO: Shallow Feature Injection for Detecting Closely Spaced Objects in Remote Sensing Imagery**|Muyang Li et.al.|[2612.50404](http://arxiv.org/abs/2612.50404)|null|
+|**2026-12-31**|**Learning from Events: Class-Incremental Object Detection on NPU-Enabled Microcontrollers**|Julian Moosmann et.al.|[2612.50336](http://arxiv.org/abs/2612.50336)|null|
+|**2026-12-31**|**SCGNav: Spatial Cognition-Guided Object Goal Navigation with Vision-Language Models**|Wei Li et.al.|[2612.49811](http://arxiv.org/abs/2612.49811)|null|
 |**2026-12-30**|**Robust Judges for Detecting Hallucinations and Biases in Multi-modal Educational Exams**|Miriam Coccia et.al.|[2612.48457](http://arxiv.org/abs/2612.48457)|null|
 |**2026-12-29**|**Resilient 3D Object Detection under Beam Sparsity: Structured Scan-Line Supervision and Soft Cross-Modal Gating**|Di Sun et.al.|[2612.46987](http://arxiv.org/abs/2612.46987)|null|
 |**2026-12-29**|**Advection-Consistent Spatiotemporal Modeling for Event-Based Small Object Detection**|Wen Guo et.al.|[2612.46183](http://arxiv.org/abs/2612.46183)|null|
@@ -374,7 +381,7 @@ layout: default
 |**2026-12-21**|**SlidingPillar: Sliding-Window Attention in the BEV Transformer of PillarDETR for Real-Time 3D Object Detection**|Smit Kadvani et.al.|[2612.34213](http://arxiv.org/abs/2612.34213)|null|
 |**2026-12-21**|**DriveCache: On-Board Compute Caching for Scalable Vehicular Edge Computing Networks**|Suvarthi Sarkar et.al.|[2612.34149](http://arxiv.org/abs/2612.34149)|null|
 |**2026-12-20**|**LCD $^3$ : Layout-Conditioned Diffusion for Dataset Distillation in Object Detection**|Yue Cao et.al.|[2612.33631](http://arxiv.org/abs/2612.33631)|null|
-|**2026-12-20**|**Locating the Root Apex and Root-Filling End on Periapical Radiographs:Heatmap Regression Vs YOLO Baseline**|Muhammad Mustafa Shaha et.al.|[2612.33550](http://arxiv.org/abs/2612.33550)|null|
+|**2026-12-31**|**Locating the Root Apex and Root-Filling End on Periapical Radiographs:Heatmap Regression Vs YOLO Baseline**|Muhammad Mustafa Shaha et.al.|[2612.33550](http://arxiv.org/abs/2612.33550)|null|
 |**2026-12-20**|**Beyond Single-Agent Tricks: Harnessing Multi-Agent Synergy for Self-Supervised Collaborative 3D Object Detection**|Junhao Xu et.al.|[2612.33297](http://arxiv.org/abs/2612.33297)|null|
 |**2026-12-20**|**Frequency and Structure Analysis of Black-Box Adversarial Perturbations for Object Detection**|Gang Min Kim et.al.|[2612.32919](http://arxiv.org/abs/2612.32919)|null|
 |**2026-12-20**|**Appearance and Structure-aligned Image Generation For Domain Adaptive Object Detection**|Zhu Xu et.al.|[2612.32887](http://arxiv.org/abs/2612.32887)|null|
@@ -1835,6 +1842,11 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-31**|**Tracking Between Frames: High-Rate On-Chip Motion Priors for Visual Odometry**|Bharghav Kota et.al.|[2612.50785](http://arxiv.org/abs/2612.50785)|null|
+|**2026-12-31**|**Real-Time Stereo Visual Odometry with Learned Stereo Edges on Sparse Patches**|Tolga Demirdal et.al.|[2612.50580](http://arxiv.org/abs/2612.50580)|null|
+|**2026-12-31**|**Heterogeneous Multi-Robot Air-Ground Collaborative SLAM**|Haichuan Li et.al.|[2612.50084](http://arxiv.org/abs/2612.50084)|null|
+|**2026-12-31**|**Adaptive Scene Change-Based Loop Closure Detection via a Pyramid- and Heap-Based Dual-Codebook**|Kuo-Liang Chung et.al.|[2612.49991](http://arxiv.org/abs/2612.49991)|null|
+|**2026-12-31**|**Online-Instant2DGS: Persistent, Oriented, and Transactional 2D Gaussian Splatting for High-Speed Online Surface Mapping**|Junlin Dai et.al.|[2612.49609](http://arxiv.org/abs/2612.49609)|null|
 |**2026-12-30**|**City-Mesh3R-v2: Efficient and High-Quality City-Scale 3D Mesh Reconstruction**|Sourav Ghosh et.al.|[2612.48892](http://arxiv.org/abs/2612.48892)|null|
 |**2026-12-30**|**Lightning-GS: Geometry-Guided LiDAR-Camera 3D Gaussian Splatting for Novel View Synthesis**|Yang Liu et.al.|[2612.48734](http://arxiv.org/abs/2612.48734)|null|
 |**2026-12-30**|**Seeing Is Not Believing: Object Permanence for Online Zero-Shot 3D Segmentation in a Changing World**|Yuanyang Zhang et.al.|[2612.47963](http://arxiv.org/abs/2612.47963)|null|
@@ -1848,7 +1860,7 @@ layout: default
 |**2026-12-28**|**Subsecond Structure from Motion: From Photos to Trained Gaussians in About One Second**|Hao Xuan Zhang et.al.|[2612.45186](http://arxiv.org/abs/2612.45186)|null|
 |**2026-12-28**|**CRISP-SLAM: Calibration-Free Rotation-Consistent Feed-Forward-Guided Monocular SLAM for Kilometer-Scale Driving**|Guoqing Chen et.al.|[2612.44390](http://arxiv.org/abs/2612.44390)|null|
 |**2026-12-28**|**EgoTUI: Egocentric Tactile Universal Interface from Human to Humanoid**|Junhang Wei et.al.|[2612.44148](http://arxiv.org/abs/2612.44148)|null|
-|**2026-12-27**|**CoReSep: Input Composition for Unifying Speech Separation and Target Speaker Extraction with a Pretrained Speech Foundation Model**|Jun Gao et.al.|[2612.43705](http://arxiv.org/abs/2612.43705)|**[link](https://github.com/Toujours777/CoReSep)**|
+|**2026-12-27**|**CoReSep: Input Composition for Unifying Speech Separation and Target Speaker Extraction with a Pretrained Speech Foundation Model**|Jun Gao et.al.|[2612.43705](http://arxiv.org/abs/2612.43705)|null|
 |**2026-12-27**|**PanoGS-SLAM: Globally Consistent 3D Gaussian SLAM for Panoramic Streams**|Boyang Lan et.al.|[2612.43588](http://arxiv.org/abs/2612.43588)|null|
 |**2026-12-22**|**Splataverse: A Large Scale Dataset for Gaussian Splats of Objects, Articulations, and Cities**|Maximum Wilder-Smith et.al.|[2612.43189](http://arxiv.org/abs/2612.43189)|null|
 |**2026-12-25**|**DIVE-Mapping: Metric-Divergence-Guided Large-Scale Multi-Session LiDAR Mapping**|Xiaoyi Zhong et.al.|[2612.41852](http://arxiv.org/abs/2612.41852)|null|
